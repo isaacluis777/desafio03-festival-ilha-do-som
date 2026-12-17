@@ -9,7 +9,7 @@ Análise de Ciência de Dados e Automação para investigar a causa raiz do prej
 * Isaac Luis Campos Moreira — Ciência de Dados
 * Jônatas Galdino Louzada — Ciência de Dados
 * Francivaldo da Silva Alves — Ciência de Dados
-* Mayra Jamilly Silva Aguiar  — Ciência de Dados
+* Mayra Jamylle Silva Aguiar  — Ciência de Dados
 * Nayra Giselle da Silva Oliveira — Automação e IA
 
 ## Ferramenta usada
